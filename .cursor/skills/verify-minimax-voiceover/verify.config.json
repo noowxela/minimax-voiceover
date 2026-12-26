@@ -1,0 +1,13 @@
+{
+  "app": "minimax-voiceover",
+  "defaultPort": 4613,
+  "forbiddenPorts": [],
+  "cwd": ".",
+  "build": ["npm", "run", "build"],
+  "serve": ["npx", "vite", "--host", "127.0.0.1", "--port", "{port}", "--strictPort"],
+  "basePath": "/",
+  "readyPath": "/",
+  "readyIncludes": "root",
+  "readySelector": "h1",
+  "env": { "MINIMAX_API_KEY": "" }
+}
